@@ -401,3 +401,7 @@ body.lead-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
   .hero-card:hover,.hero-card:focus-within,.hero-card__btn:hover svg{transform:none}
 }
+
+/* 知识产权、场景方案、客户案例：图片跟首页卡片同弧度，按钮跟首页按钮同为胶囊。 */
+.ip-viewport,.case-card{border-radius:clamp(17px,1.7vw,32px)}
+.ip-explore,.ip-case-btn{border-radius:999px}
