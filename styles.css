@@ -405,3 +405,11 @@ body.lead-open{overflow:hidden}
 /* 知识产权、场景方案、客户案例：图片跟首页卡片同弧度，按钮跟首页按钮同为胶囊。 */
 .ip-viewport,.case-card{border-radius:clamp(17px,1.7vw,32px)}
 .ip-explore,.ip-case-btn{border-radius:999px}
+
+/* 首页背景视频整体压暗，左右都盖一层，避免只有左侧发暗。 */
+.hero-slide{filter:brightness(.82) contrast(1.04) saturate(1.02)}
+.photo-hero:after{
+  background:
+    linear-gradient(90deg,rgba(6,8,14,.68) 0%,rgba(6,8,14,.4) 28%,rgba(6,8,14,.28) 58%,rgba(6,8,14,.22) 100%),
+    linear-gradient(180deg,rgba(6,8,14,.16) 0%,transparent 24%,rgba(6,8,14,.52) 100%);
+}
